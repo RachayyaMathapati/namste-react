@@ -1,0 +1,73 @@
+@import "tailwindcss";
+/* h4{
+    margin: 5px 0;
+    font-weight: normal;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid black;
+  padding: 10px;
+}
+
+.logo {
+  width: 60px;
+}
+
+.nav-items > ul {
+  list-style-type: none;
+  display: flex;
+  gap: 20px;
+}
+.res-container,.shimmer-container{
+    display: flex;
+    gap: 20px;  
+    flex-wrap: wrap;
+}
+.res-card{
+  border: 1px solid black;
+  width: 200px;
+  height: 100%;  
+  padding: 5px;
+}
+.shimmer-card{
+  background-color: #f0f0f0f0;
+  width: 200px;
+  height: 300px; 
+  margin: 10px;
+}
+.res-card:hover {
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.75);
+  border: 1px solid black;
+  cursor: pointer;
+}
+.filter{
+    padding: 10px;
+}
+
+.res-log{
+    width: 100%;
+}
+
+.search{
+    padding: 10px;
+}
+.filter{
+  display: flex;
+  padding: 10px;  
+  margin: 10px;
+  justify-content: space-between;
+}
+.user-card{
+  padding: 10px;
+  border: 1px solid black;
+}
+.RestView{
+  gap: 20px;
+  padding: 10px;
+}
+.rest-image{
+  width: 300px;
+  height: 300px;
+  border: 1px solid black;
+} */
